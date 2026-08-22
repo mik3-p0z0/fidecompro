@@ -1,0 +1,18 @@
+# NetBeans: salidas de compilacion y configuracion privada
+build/
+dist/
+nbproject/private/
+
+# Persistencia obsoleta del avance 2 (los .dat fueron sustituidos por MySQL)
+*.dat
+
+# Comprobantes generados por la aplicacion al facturar
+F-*.txt
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
+
+# Material personal, fuera del repo
+_to_delete/
+docs/

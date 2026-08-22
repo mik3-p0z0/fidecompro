@@ -1,0 +1,20 @@
+CARPETA lib/ - Driver JDBC de MySQL (Connector/J)
+
+El proyecto espera aqui el archivo:
+
+    mysql-connector-j-9.3.0.jar
+
+Como obtenerlo:
+
+1. Descargar MySQL Connector/J en su version "Platform Independent" (ZIP)
+   desde https://dev.mysql.com/downloads/connector/j/
+2. Extraer del ZIP el archivo mysql-connector-j-X.Y.Z.jar
+3. Copiarlo a esta carpeta. Si la version descargada no es la 9.3.0,
+   renombrar la copia a mysql-connector-j-9.3.0.jar (el nombre debe
+   coincidir con la referencia de nbproject/project.properties), o bien
+   actualizar esa referencia en NetBeans:
+   clic derecho al proyecto > Properties > Libraries > Compile > Add JAR/Folder.
+
+El jar NO es un framework: es el driver estandar JDBC que traduce las
+llamadas java.sql.* al protocolo de red de MySQL. Todo el codigo del
+proyecto esta escrito desde cero sobre la API java.sql del propio JDK.
