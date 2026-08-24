@@ -140,7 +140,10 @@ public class VentanaClientes extends JFrame {
 
         add(panelTabla, BorderLayout.SOUTH);
 
-        setSize(880, 580);
+        // Mismo ajuste que VentanaProductos: tamano holgado y minimo
+        // garantizado para que los botones nunca queden fuera de vista.
+        setSize(960, 640);
+        setMinimumSize(new java.awt.Dimension(880, 600));
         setLocationRelativeTo(null);
 
         cargarClientes();

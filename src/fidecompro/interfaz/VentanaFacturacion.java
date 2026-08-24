@@ -162,7 +162,8 @@ public class VentanaFacturacion extends JFrame {
 
         add(abajo, BorderLayout.SOUTH);
 
-        setSize(860, 620);
+        setSize(920, 660);
+        setMinimumSize(new java.awt.Dimension(860, 620));
         setLocationRelativeTo(null);
 
         cargarClientes();

@@ -139,7 +139,11 @@ public class VentanaProductos extends JFrame {
 
         add(panelTabla, BorderLayout.SOUTH);
 
-        setSize(780, 580);
+        // Tamano holgado y minimo garantizado: en pantallas con escala
+        // de Windows al 125-150% los botones del formulario quedaban
+        // fuera de vista con el tamano anterior.
+        setSize(940, 640);
+        setMinimumSize(new java.awt.Dimension(860, 600));
         setLocationRelativeTo(null);
 
         cargarProductos();
